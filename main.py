@@ -1,9 +1,9 @@
 import os
 
 TEXT = (
-    "Simmer pork bones, ginger and garlic for 8 hours; season with soy tare "
-    "and black garlic oil, add fresh noodles cooked 90 seconds, top with "
-    "chashu, ajitama egg, scallions and nori, and serve hot."
+    "Blanch pork bones, simmer 3 hours with ginger, garlic and kombu; "
+    "season with soy tare and black garlic oil, add fresh noodles cooked "
+    "90 seconds, top with chashu, ajitama egg, scallions and nori."
 )
 
 
